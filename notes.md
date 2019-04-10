@@ -1,6 +1,6 @@
-#Notes
+# Notes
 
-##Goals
+## Goals
 
 Apple Pay Locations (Accepted)
 
@@ -12,7 +12,7 @@ Users ability to add places(Third party Input)
 	-Places Visited 
 	-Favorites
 
-##Refrences
+## Refrences
 
 Places = (Notations)
 
